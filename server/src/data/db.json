@@ -1,0 +1,704 @@
+{
+  "scenarios": [
+    {
+      "_id": "0bfbf41a-ab75-4897-9058-17e6200c84d3",
+      "title": "The Tortoise and the Hare",
+      "storyTitle": "The Tortoise and the Hare",
+      "difficulty": "Beginner",
+      "concepts": [
+        "loops",
+        "variables"
+      ],
+      "context": "Aesop's Fables: A proud Hare challenges a slow Tortoise to a race. The Hare sleeps while the Tortoise crawls step-by-step.",
+      "storyText": "In a lush green forest, a proud Hare laughed at a slow-moving Tortoise. Challenged to a race, the Hare dashed ahead, leaving the Tortoise far behind. Confident of his massive lead, the Hare decided to take a nap under a shady oak tree. Meanwhile, the Tortoise crawled steadily, step-by-step, never pausing, until he passed the sleeping Hare and crossed the finish line to win the race.",
+      "visualPrompt": "A race track in a green meadow. A fast hare is sleeping under a shady oak tree, while a slow but steady tortoise continues stepping forward toward a red checkered finish line.",
+      "pythonConcept": "Loops (while loop vs. for loop) & Variables (Speed, Position)",
+      "objectives": [
+        "Understand loops as repeated progress",
+        "Model state using position variables",
+        "Use conditional checks to break out or pause loops"
+      ],
+      "sampleReasoning": "Tortoise movement is a continuous loop adding speed to position. Hare sleeping breaks his running loop.",
+      "effectivenessScore": 98,
+      "mcqList": [
+        {
+          "question": "In Python terms, the Tortoise's continuous step-by-step advance towards the finish line is best represented by which construct?",
+          "options": [
+            "A conditional \"if\" check",
+            "A repeating loop that increments a position variable (e.g. position += 1)",
+            "A single function return statement",
+            "A string variable naming the forest"
+          ],
+          "correctIndex": 1,
+          "explanation": "The Tortoise's movement is a repeating action that continues until a condition (reaching the finish line) is met. This translates directly to a loop structure incrementing a state variable."
+        },
+        {
+          "question": "The Hare runs fast but sleeps. What Python statement can model the Hare's sudden pause or exit from his running loop?",
+          "options": [
+            "continue",
+            "return",
+            "break",
+            "pass"
+          ],
+          "correctIndex": 2,
+          "explanation": "In Python, a \"break\" statement is used to immediately exit or interrupt a loop. The Hare sleeping represents a conditional interruption (break) of his running loop."
+        }
+      ],
+      "codeSnippet": "# The Tortoise and the Hare Race Simulation\ntortoise_position = 0\nhare_position = 0\nfinish_line = 10\n\ntortoise_speed = 1\nhare_speed = 3\n\nprint(\"Race starts!\")\n\n# Simulate ticks of time\nfor tick in range(1, 11):\n    # Tortoise keeps moving steadily\n    tortoise_position += tortoise_speed\n    \n    # Hare moves unless he takes a nap\n    if tick == 3:\n        print(f\"Tick {tick}: Hare falls asleep!\")\n    \n    if tick < 3:\n        hare_position += hare_speed\n    else:\n        # Hare is asleep (break/paused movement)\n        pass\n        \n    print(f\"Tick {tick} -> Tortoise Position: {tortoise_position}, Hare Position: {hare_position}\")\n    \n    if tortoise_position >= finish_line:\n        print(\"Tortoise crosses the finish line!\")\n        break\n    if hare_position >= finish_line:\n        print(\"Hare crosses the finish line!\")\n        break\n\nif tortoise_position > hare_position:\n    print(\"Tortoise wins!\")\nelif hare_position > tortoise_position:\n    print(\"Hare wins!\")\nelse:\n    print(\"It's a tie!\")\n",
+      "createdAt": "2026-08-27T07:57:21.442Z",
+      "updatedAt": "2026-08-27T07:57:21.442Z"
+    },
+    {
+      "_id": "6064a600-2b1c-410c-bd38-1233baa0e54f",
+      "title": "The Monkey and the Crocodile",
+      "storyTitle": "The Monkey and the Crocodile",
+      "difficulty": "Explorer",
+      "concepts": [
+        "conditionals",
+        "boolean-logic"
+      ],
+      "context": "Panchatantra: A clever Monkey on a rose-apple tree outwits a Crocodile who tries to take him mid-river for his heart.",
+      "storyText": "A clever Monkey lived on a sweet rose-apple tree by a riverbank. He became close friends with a Crocodile and shared sweet apples. However, the Crocodile's wife desired to eat the Monkey's sweet heart. The Crocodile reluctantly agreed and lured the Monkey onto his back to cross the river. Mid-river, the Crocodile revealed his true intent. The Monkey quickly lied, saying he left his heart back on the tree, and requested they return. Once back, the Monkey scrambled up to safety and declared the friendship over.",
+      "visualPrompt": "A bright blue river next to a lush rose-apple tree. A monkey is high up in the green leaves throwing red apples, while a large green crocodile floats in the water looking up.",
+      "pythonConcept": "Conditionals (if / else) & Boolean Logic (True / False)",
+      "objectives": [
+        "Compare different states using comparison operators",
+        "Branch logic paths based on boolean values",
+        "Use nested conditionals to handle layered situations"
+      ],
+      "sampleReasoning": "If monkey is on the tree, he is safe. If he is on the crocodile back, safety depends on deception.",
+      "effectivenessScore": 95,
+      "mcqList": [
+        {
+          "question": "Which variable type and state check best determines the Crocodile's strategy based on whether the Monkey is on his tree or on his back in the river?",
+          "options": [
+            "A string variable indicating the Monkey's location, checked with an \"if-else\" conditional statement",
+            "A while loop running indefinitely",
+            "A function that returns the total count of sweet apples eaten",
+            "A list containing multiple crocodile species"
+          ],
+          "correctIndex": 0,
+          "explanation": "The decision logic (\"If the monkey is on the tree, he is safe. Else if he is on my back in the river, I can attempt to take him\") depends on checking a state variable (location) using conditional branches (\"if/elif/else\")."
+        },
+        {
+          "question": "What is the truth value of the check \"if monkey_on_tree:\" when the Monkey is on the Crocodile's back?",
+          "options": [
+            "True",
+            "False",
+            "None",
+            "Error"
+          ],
+          "correctIndex": 1,
+          "explanation": "When the Monkey is on the Crocodile's back, the condition \"monkey_on_tree\" is False, causing the execution flow to branch into the \"else\" block."
+        }
+      ],
+      "codeSnippet": "# The Monkey and the Crocodile Logic\nmonkey_location = \"Back of Crocodile\" # Can be \"Tree\" or \"Back of Crocodile\"\ncrocodile_reveals_truth = True\n\nprint(f\"Monkey is currently at: {monkey_location}\")\n\nif monkey_location == \"Tree\":\n    print(\"Monkey is safe high up on the branches!\")\n    monkey_safe = True\nelse:\n    # Monkey is on the crocodile's back in the water\n    print(\"Monkey is in danger in the middle of the river!\")\n    \n    if crocodile_reveals_truth:\n        print(\"Monkey: 'Oh! I left my heart on the tree! Let's go back and get it.'\")\n        # Crocodile believes the monkey\n        monkey_location = \"Tree\"\n        print(\"Crocodile swims back. Monkey jumps onto the tree.\")\n        monkey_safe = True\n    else:\n        print(\"Crocodile takes the monkey away.\")\n        monkey_safe = False\n\nprint(f\"Safety Status: Safe = {monkey_safe}\")\n",
+      "createdAt": "2026-08-27T07:57:21.442Z",
+      "updatedAt": "2026-08-27T07:57:21.442Z"
+    },
+    {
+      "_id": "db64b891-7b82-4536-a9cb-776152eae8f1",
+      "title": "The Golden Goose",
+      "storyTitle": "The Golden Goose",
+      "difficulty": "Builder",
+      "concepts": [
+        "functions",
+        "state-mutation"
+      ],
+      "context": "Jataka Tales / Aesop: A greedy farmer kills his magical goose which lays one golden egg daily, trying to extract all gold at once.",
+      "storyText": "A poor farmer owned a wonderful Goose that laid a single golden egg every single day. This made the farmer comfortable, but he grew greedy. He thought that if he killed the Goose, he could get all the gold inside her body at once. So, he killed the Goose, only to find she was just like any other ordinary goose inside. Now, he had neither the Goose nor any more golden eggs.",
+      "visualPrompt": "A golden-feathered goose standing proudly inside a farmyard. Beside it is a single, glowing golden egg, while a greedy farmer holds shears, contemplating his next move.",
+      "pythonConcept": "Functions & Return Values vs. Infinite Resource Errors",
+      "objectives": [
+        "Define functions that encapsulate a reusable action",
+        "Use return statements to pass values back from functions",
+        "Understand how modifying global state affects function outputs"
+      ],
+      "sampleReasoning": "lay_golden_egg() is a function returning 1 egg. If we kill the goose, goose_alive state is mutated to False.",
+      "effectivenessScore": 94,
+      "mcqList": [
+        {
+          "question": "What does calling lay_golden_egg() once represent in Python, and what does it return?",
+          "options": [
+            "A loop statement returning a list of all eggs that will ever be laid",
+            "A function execution that returns a single golden egg value (e.g. 1) and advances the daily state",
+            "An infinite variable declaration that destroys the goose",
+            "A class definition for farm animals"
+          ],
+          "correctIndex": 1,
+          "explanation": "A function encapsulates a specific task. Calling \"lay_golden_egg()\" executes a single action that returns one value (the egg) per step. Running it repeatedly in a single step to force multiple returns violates the logic unless state is preserved."
+        },
+        {
+          "question": "What happens to the Goose's state (goose_alive) when the farmer's greedy logic executes?",
+          "options": [
+            "It becomes False, permanently disabling future lay_golden_egg() calls",
+            "It loops indefinitely to generate double the gold",
+            "It raises a syntax error automatically",
+            "It multiplies the golden eggs laid by ten"
+          ],
+          "correctIndex": 0,
+          "explanation": "Killing the goose sets \"goose_alive = False\". Any subsequent function call will return 0, representing the permanent destruction of the resource."
+        }
+      ],
+      "codeSnippet": "# The Golden Goose Simulation\ngoose_alive = True\ntotal_gold_eggs = 0\n\ndef lay_golden_egg():\n    global goose_alive, total_gold_eggs\n    if goose_alive:\n        total_gold_eggs += 1\n        return 1\n    else:\n        print(\"Error: The goose is dead. No eggs can be laid.\")\n        return 0\n\n# Day 1: Normal execution\negg_today = lay_golden_egg()\nprint(f\"Day 1: Goose laid {egg_today} golden egg. Total: {total_gold_eggs}\")\n\n# Farmer gets greedy and decides to kill the goose (setting state to dead)\nprint(\"Farmer: 'Let me get all the gold at once!' -> Kills the Goose.\")\ngoose_alive = False\n\n# Day 2: Attempting to get another egg\negg_today_after_greed = lay_golden_egg()\nprint(f\"Day 2: Goose laid {egg_today_after_greed} golden eggs. Total: {total_gold_eggs}\")\n",
+      "createdAt": "2026-08-27T07:57:21.442Z",
+      "updatedAt": "2026-08-27T07:57:21.442Z"
+    },
+    {
+      "_id": "fd9b4c51-8c98-44a4-9bfc-3bba56457383",
+      "title": "The Crow and the Pitcher",
+      "storyTitle": "The Crow and the Pitcher",
+      "difficulty": "Explorer",
+      "concepts": [
+        "lists",
+        "list-operations"
+      ],
+      "context": "Aesop's Fables: A thirsty Crow drops pebbles one-by-one into a pitcher to raise the water level until he can drink.",
+      "storyText": "A thirsty Crow found a pitcher with water, but it was too low for him to reach. He tried to tip it over, but it was too heavy. Looking around, he saw pebbles on the ground. He began dropping them into the pitcher one by one. With each pebble, the water level rose slightly. Eventually, the water rose high enough, and the Crow was able to drink and save his life.",
+      "visualPrompt": "A tall clay pitcher with a narrow neck, containing a tiny bit of water at the very bottom. A black crow sits on the rim, dropping small gray pebbles into the neck one by one.",
+      "pythonConcept": "Lists / Arrays (pebbles = []) & List Operations (append(), len())",
+      "objectives": [
+        "Initialize lists as empty containers",
+        "Use append() to insert items dynamically into a list",
+        "Inspect list size using the built-in len() function"
+      ],
+      "sampleReasoning": "Crow dropping pebbles adds items to a list of pebbles. Water level increases proportionally to the length of the list.",
+      "effectivenessScore": 92,
+      "mcqList": [
+        {
+          "question": "How would you add a pebble to the pitcher's list of pebbles in Python?",
+          "options": [
+            "pebbles.remove(1)",
+            "pebbles.append(\"pebble\")",
+            "pebbles.pop()",
+            "pebbles = \"pebble\""
+          ],
+          "correctIndex": 1,
+          "explanation": "The \"append()\" method adds an element to the end of a list, simulating the action of dropping a pebble into the container."
+        },
+        {
+          "question": "What Python function allows the crow to check the total count of pebbles inside the list?",
+          "options": [
+            "count(pebbles)",
+            "pebbles.size()",
+            "len(pebbles)",
+            "pebbles.sum()"
+          ],
+          "correctIndex": 2,
+          "explanation": "In Python, the built-in \"len()\" function returns the number of items in a list or collection."
+        }
+      ],
+      "codeSnippet": "# The Crow and the Pitcher Simulation\npebbles_in_pitcher = []\nwater_level = 2.0  # Starting height in cm\nreach_threshold = 5.0  # Level needed to drink\n\nprint(f\"Initial water level: {water_level} cm\")\nprint(f\"Goal level to reach: {reach_threshold} cm\")\n\n# Crow drops pebbles until water level is high enough\nwhile water_level < reach_threshold:\n    # Add a pebble to the list\n    pebbles_in_pitcher.append(\"pebble\")\n    \n    # Each pebble increases water level by 0.5 cm\n    water_level += 0.5\n    \n    print(f\"Dropped pebble {len(pebbles_in_pitcher)}: Water level rises to {water_level} cm\")\n\nprint(\"Success! The crow can now drink.\")\nprint(f\"Total pebbles dropped: {len(pebbles_in_pitcher)}\")\n",
+      "createdAt": "2026-08-27T07:57:21.442Z",
+      "updatedAt": "2026-08-27T07:57:21.442Z"
+    },
+    {
+      "_id": "80a4a514-b9cb-49e0-a7d4-585cb9a44081",
+      "title": "The Fox and the Crow",
+      "storyTitle": "The Fox and the Crow",
+      "difficulty": "Dynamic NLP",
+      "topic": "Conditionals",
+      "concepts": [
+        "conditionals",
+        "boolean-logic"
+      ],
+      "context": "Custom NLP Story (Conditionals): 2 characters, 7 objects, 8 SVO triplets extracted.",
+      "storyText": "A black Crow perched on a high branch holding cheese in her beak. A sly Fox spotted the cheese and praised her feathers. When he asked the Crow to sing a song, she opened her beak. The cheese fell onto the grass, and the Fox snatched the prize.",
+      "pythonConcept": "Conditionals (if / elif / else) & Boolean Logic (crow_alert)",
+      "objectives": [
+        "Represent Crow's decision around 'high branch holding cheese' with boolean conditions",
+        "Branch execution paths using if / elif / else",
+        "Evaluate compound boolean checks accurately"
+      ],
+      "sampleReasoning": "Detected primary actor 'Crow' and object 'high branch holding cheese'. Mapped 'Crow -> perch -> high branch holding cheese' to Conditionals.",
+      "effectivenessScore": 96,
+      "conceptMappings": [
+        {
+          "icon": "🔀",
+          "title": "Decision Point (Crow)",
+          "description": "When Crow decides whether to 'perch' high branch holding cheese, an if-statement selects the matching branch.",
+          "code": "if crow_has_high_branch_holding_cheese:"
+        },
+        {
+          "icon": "🛡️",
+          "title": "Alternative Path (Fox)",
+          "description": "If the primary condition fails, elif / else provides the fallback outcome involving Fox.",
+          "code": "else: outcome = \"fallback\""
+        },
+        {
+          "icon": "✅",
+          "title": "Boolean Guard",
+          "description": "True/False variables control which story branch executes.",
+          "code": "crow_alert = False"
+        }
+      ],
+      "miniQuiz": {
+        "title": "Concept Check: Conditional Branching",
+        "code": "has_high_branch_holding_cheese = True\nif has_high_branch_holding_cheese:\n    status = \"Ready\"\nelse:\n    status = \"Waiting\"\nprint(status)",
+        "question": "Which string is printed for status?",
+        "options": [
+          "Ready",
+          "Waiting",
+          "True",
+          "None"
+        ],
+        "correctIndex": 0,
+        "explanation": "Because has_high_branch_holding_cheese is True, the if-branch runs and assigns status = 'Ready'."
+      },
+      "mcqList": [
+        {
+          "questionType": "mcq",
+          "question": "In 'The Fox and the Crow', how should Python decide between two outcomes when Crow encounters 'high branch holding cheese'?",
+          "options": [
+            "Using an if / else conditional statement checking a boolean state",
+            "Using an empty list []",
+            "Using a comment starting with #",
+            "Using a print statement without any condition"
+          ],
+          "correctIndex": 0,
+          "explanation": "Conditional branching (if / elif / else) routes execution based on True/False conditions."
+        },
+        {
+          "questionType": "fill_in_blank",
+          "code": "is_safe = False\nif is_safe:\n    print(\"Rest\")\n____:\n    print(\"Act\")",
+          "completedCode": "is_safe = False\nif is_safe:\n    print(\"Rest\")\nelse:\n    print(\"Act\")",
+          "question": "Fill in the blank keyword for the fallback branch when is_safe is False:",
+          "options": [
+            "then",
+            "else",
+            "for",
+            "def"
+          ],
+          "correctIndex": 1,
+          "explanation": "'else:' handles every case where the preceding 'if' (and any 'elif') conditions are False."
+        },
+        {
+          "questionType": "output_prediction",
+          "code": "high_branch_holding_cheese_level = 7\nif high_branch_holding_cheese_level > 10:\n    print(\"High\")\nelif high_branch_holding_cheese_level >= 5:\n    print(\"Medium\")\nelse:\n    print(\"Low\")",
+          "question": "Given high_branch_holding_cheese_level = 7, what does this if/elif/else block print?",
+          "options": [
+            "High",
+            "Medium",
+            "Low",
+            "Nothing"
+          ],
+          "correctIndex": 1,
+          "explanation": "7 > 10 is False, so Python checks elif 7 >= 5 (True) and prints 'Medium'."
+        }
+      ],
+      "codeSnippet": "# The Fox and the Crow - Conditional Branching\ncrow_has_high_branch_holding_cheese = True\ncrow_alert = False\n\nif crow_has_high_branch_holding_cheese and not crow_alert:\n    outcome = \"Crow must stay cautious around Fox!\"\nelif crow_alert:\n    outcome = \"Crow protects high branch holding cheese safely.\"\nelse:\n    outcome = \"Crow searches for high branch holding cheese.\"\n\nprint(outcome)\n",
+      "astVerification": {
+        "passed": 4,
+        "total": 4,
+        "passRate": 1,
+        "allValid": true
+      },
+      "isCustom": true,
+      "nlpAnalysis": {
+        "preprocessed": {
+          "raw_text": "A black Crow perched on a high branch holding cheese in her beak. A sly Fox spotted the cheese and praised her feathers. When he asked the Crow to sing a song, she opened her beak. The cheese fell onto the grass, and the Fox snatched the prize.",
+          "cleaned_text": "A black Crow perched on a high branch holding cheese in her beak. A sly Fox spotted the cheese and praised her feathers. When he asked the Crow to sing a song, she opened her beak. The cheese fell onto the grass, and the Fox snatched the prize.",
+          "sentence_count": 4,
+          "sentences": [
+            {
+              "index": 0,
+              "text": "A black Crow perched on a high branch holding cheese in her beak.",
+              "resolved_text": "A black Crow perched on a high branch holding cheese in the Crow's beak."
+            },
+            {
+              "index": 1,
+              "text": "A sly Fox spotted the cheese and praised her feathers.",
+              "resolved_text": "A sly Fox spotted the cheese and praised the Fox's feathers."
+            },
+            {
+              "index": 2,
+              "text": "When he asked the Crow to sing a song, she opened her beak.",
+              "resolved_text": "When the Fox asked the Crow to sing a song, the Fox opened the Fox's beak."
+            },
+            {
+              "index": 3,
+              "text": "The cheese fell onto the grass, and the Fox snatched the prize.",
+              "resolved_text": "The cheese fell onto the grass, and the Fox snatched the prize."
+            }
+          ],
+          "resolved_text": "A black Crow perched on a high branch holding cheese in the Crow's beak. A sly Fox spotted the cheese and praised the Fox's feathers. When the Fox asked the Crow to sing a song, the Fox opened the Fox's beak. The cheese fell onto the grass, and the Fox snatched the prize.",
+          "coreferences": [
+            {
+              "pronoun": "her",
+              "resolved_to": "the Crow",
+              "sentence_index": 0,
+              "token_index": 11,
+              "start_char": 56,
+              "end_char": 59
+            },
+            {
+              "pronoun": "her",
+              "resolved_to": "the Fox",
+              "sentence_index": 1,
+              "token_index": 22,
+              "start_char": 107,
+              "end_char": 110
+            },
+            {
+              "pronoun": "he",
+              "resolved_to": "the Fox",
+              "sentence_index": 2,
+              "token_index": 26,
+              "start_char": 126,
+              "end_char": 128
+            },
+            {
+              "pronoun": "she",
+              "resolved_to": "the Fox",
+              "sentence_index": 2,
+              "token_index": 35,
+              "start_char": 160,
+              "end_char": 163
+            },
+            {
+              "pronoun": "her",
+              "resolved_to": "the Fox",
+              "sentence_index": 2,
+              "token_index": 37,
+              "start_char": 171,
+              "end_char": 174
+            }
+          ]
+        },
+        "characters": [
+          {
+            "name": "Crow",
+            "entity_type": "Character",
+            "source": "spaCy NER",
+            "ner_label": "PERSON",
+            "python_var": "crow_state",
+            "python_mapping": "Python Variable"
+          },
+          {
+            "name": "Fox",
+            "entity_type": "Character",
+            "source": "spaCy NER",
+            "ner_label": "ORG",
+            "python_var": "fox_state",
+            "python_mapping": "Python Variable"
+          }
+        ],
+        "objects": [
+          {
+            "name": "high branch holding cheese",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NOUN_CHUNK",
+            "is_plural": false,
+            "python_var": "high_branch_holding_cheese",
+            "python_mapping": "Data Structure"
+          },
+          {
+            "name": "beak",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NOUN_CHUNK",
+            "is_plural": false,
+            "python_var": "beak",
+            "python_mapping": "Data Structure"
+          },
+          {
+            "name": "cheese",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NOUN_CHUNK",
+            "is_plural": false,
+            "python_var": "cheese",
+            "python_mapping": "Data Structure"
+          },
+          {
+            "name": "feathers",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NOUN_CHUNK",
+            "is_plural": true,
+            "python_var": "feathers_list",
+            "python_mapping": "List / Collection"
+          },
+          {
+            "name": "song",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NOUN_CHUNK",
+            "is_plural": false,
+            "python_var": "song",
+            "python_mapping": "Data Structure"
+          },
+          {
+            "name": "grass",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NOUN_CHUNK",
+            "is_plural": false,
+            "python_var": "grass",
+            "python_mapping": "Data Structure"
+          },
+          {
+            "name": "prize",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NOUN_CHUNK",
+            "is_plural": false,
+            "python_var": "prize",
+            "python_mapping": "Data Structure"
+          }
+        ],
+        "entity_spans": [
+          {
+            "text": "Crow",
+            "canonical": "Crow",
+            "entity_type": "Character",
+            "source": "spaCy NER",
+            "ner_label": "PERSON",
+            "python_var": "crow_state",
+            "python_construct": "Python Variable",
+            "start_char": 8,
+            "end_char": 12
+          },
+          {
+            "text": "high branch holding cheese",
+            "canonical": "high branch holding cheese",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NP_OBJECT",
+            "python_var": "high_branch_holding_cheese",
+            "python_construct": "Data Structure / State",
+            "start_char": 26,
+            "end_char": 52
+          },
+          {
+            "text": "beak",
+            "canonical": "beak",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NP_OBJECT",
+            "python_var": "beak",
+            "python_construct": "Data Structure / State",
+            "start_char": 60,
+            "end_char": 64
+          },
+          {
+            "text": "Fox",
+            "canonical": "Fox",
+            "entity_type": "Character",
+            "source": "spaCy NER",
+            "ner_label": "ORG",
+            "python_var": "fox_state",
+            "python_construct": "Python Variable",
+            "start_char": 72,
+            "end_char": 75
+          },
+          {
+            "text": "cheese",
+            "canonical": "cheese",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NP_OBJECT",
+            "python_var": "cheese",
+            "python_construct": "Data Structure / State",
+            "start_char": 88,
+            "end_char": 94
+          },
+          {
+            "text": "feathers",
+            "canonical": "feathers",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NP_OBJECT",
+            "python_var": "feathers_items",
+            "python_construct": "List / Collection",
+            "start_char": 111,
+            "end_char": 119
+          },
+          {
+            "text": "Crow",
+            "canonical": "Crow",
+            "entity_type": "Character",
+            "source": "spaCy NER",
+            "ner_label": "ORG",
+            "python_var": "crow_state",
+            "python_construct": "Python Variable",
+            "start_char": 139,
+            "end_char": 143
+          },
+          {
+            "text": "song",
+            "canonical": "song",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NP_OBJECT",
+            "python_var": "song",
+            "python_construct": "Data Structure / State",
+            "start_char": 154,
+            "end_char": 158
+          },
+          {
+            "text": "beak",
+            "canonical": "beak",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NP_OBJECT",
+            "python_var": "beak",
+            "python_construct": "Data Structure / State",
+            "start_char": 175,
+            "end_char": 179
+          },
+          {
+            "text": "cheese",
+            "canonical": "cheese",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NP_OBJECT",
+            "python_var": "cheese",
+            "python_construct": "Data Structure / State",
+            "start_char": 185,
+            "end_char": 191
+          },
+          {
+            "text": "grass",
+            "canonical": "grass",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NP_OBJECT",
+            "python_var": "grass",
+            "python_construct": "Data Structure / State",
+            "start_char": 206,
+            "end_char": 211
+          },
+          {
+            "text": "Fox",
+            "canonical": "Fox",
+            "entity_type": "Character",
+            "source": "spaCy NER",
+            "ner_label": "ORG",
+            "python_var": "fox_state",
+            "python_construct": "Python Variable",
+            "start_char": 221,
+            "end_char": 224
+          },
+          {
+            "text": "prize",
+            "canonical": "prize",
+            "entity_type": "Object",
+            "source": "Noun-Chunk Filter",
+            "ner_label": "NP_OBJECT",
+            "python_var": "prize",
+            "python_construct": "Data Structure / State",
+            "start_char": 238,
+            "end_char": 243
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Crow",
+            "verb": "perch",
+            "verb_surface": "perched",
+            "object": "high branch holding cheese",
+            "prep": "on",
+            "sentence_index": 0,
+            "sentence": "A black Crow perched on a high branch holding cheese in the Crow's beak.",
+            "dep_pattern": "nsubj -> ROOT -> prep(on) -> pobj",
+            "cue_type": "state_action",
+            "python_construct": "variable & sequential step"
+          },
+          {
+            "subject": "Fox",
+            "verb": "spot",
+            "verb_surface": "spotted",
+            "object": "cheese",
+            "sentence_index": 1,
+            "sentence": "A sly Fox spotted the cheese and praised the Fox's feathers.",
+            "dep_pattern": "nsubj -> ROOT -> dobj",
+            "cue_type": "state_action",
+            "python_construct": "variable & sequential step"
+          },
+          {
+            "subject": "Fox",
+            "verb": "praise",
+            "verb_surface": "praised",
+            "object": "feathers",
+            "sentence_index": 1,
+            "sentence": "A sly Fox spotted the cheese and praised the Fox's feathers.",
+            "dep_pattern": "nsubj -> conj -> dobj",
+            "cue_type": "collection_cue",
+            "python_construct": "list.append() / dict"
+          },
+          {
+            "subject": "Fox",
+            "verb": "ask",
+            "verb_surface": "asked",
+            "object": "Crow",
+            "sentence_index": 2,
+            "sentence": "When the Fox asked the Crow to sing a song, the Fox opened the Fox's beak.",
+            "dep_pattern": "advcl (when): nsubj -> dobj",
+            "cue_type": "conditional_cue",
+            "python_construct": "if / elif / else branch"
+          },
+          {
+            "subject": "Fox",
+            "verb": "sing",
+            "verb_surface": "sing",
+            "object": "song",
+            "sentence_index": 2,
+            "sentence": "When the Fox asked the Crow to sing a song, the Fox opened the Fox's beak.",
+            "dep_pattern": "nsubj -> xcomp -> dobj",
+            "cue_type": "conditional_cue",
+            "python_construct": "if / elif / else branch"
+          },
+          {
+            "subject": "Fox",
+            "verb": "open",
+            "verb_surface": "opened",
+            "object": "beak",
+            "sentence_index": 2,
+            "sentence": "When the Fox asked the Crow to sing a song, the Fox opened the Fox's beak.",
+            "dep_pattern": "nsubj -> ROOT -> dobj",
+            "cue_type": "conditional_cue",
+            "python_construct": "if / elif / else branch"
+          },
+          {
+            "subject": "cheese",
+            "verb": "fall",
+            "verb_surface": "fell",
+            "object": "grass",
+            "prep": "onto",
+            "sentence_index": 3,
+            "sentence": "The cheese fell onto the grass, and the Fox snatched the prize.",
+            "dep_pattern": "nsubj -> ROOT -> prep(onto) -> pobj",
+            "cue_type": "collection_cue",
+            "python_construct": "list.append() / dict"
+          },
+          {
+            "subject": "Fox",
+            "verb": "snatch",
+            "verb_surface": "snatched",
+            "object": "prize",
+            "sentence_index": 3,
+            "sentence": "The cheese fell onto the grass, and the Fox snatched the prize.",
+            "dep_pattern": "nsubj -> conj -> dobj",
+            "cue_type": "state_action",
+            "python_construct": "variable & sequential step"
+          }
+        ],
+        "cues": [
+          {
+            "sentence_index": 2,
+            "cue_type": "Conditional Cue",
+            "marker": "when",
+            "dep_tag": "advcl",
+            "clause": "When the Fox asked the Crow to sing a song",
+            "python_construct": "if / elif / else"
+          }
+        ]
+      },
+      "createdAt": "2026-11-30T16:23:13.255Z",
+      "updatedAt": "2026-11-30T16:23:13.255Z"
+    }
+  ],
+  "sessions": []
+}

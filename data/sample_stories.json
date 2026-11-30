@@ -1,0 +1,251 @@
+[
+  {
+    "id": "fable_01",
+    "title": "The Tortoise and the Hare",
+    "recommended_topic": "Loops",
+    "text": "A proud Hare mocked a slow Tortoise in the forest. Challenged to a race, the Hare dashed ahead and left the Tortoise far behind. Confident of his lead, he took a nap under a shady oak tree. Meanwhile, the Tortoise crawled steadily until he passed the sleeping Hare and crossed the finish line.",
+    "gold_entities": {
+      "characters": ["Hare", "Tortoise"],
+      "objects": ["forest", "race", "oak tree", "finish line"]
+    },
+    "gold_triplets": [
+      {"subject": "Hare", "verb": "mock", "object": "Tortoise"},
+      {"subject": "Hare", "verb": "leave", "object": "Tortoise"},
+      {"subject": "Hare", "verb": "take", "object": "nap"},
+      {"subject": "Tortoise", "verb": "pass", "object": "Hare"},
+      {"subject": "Tortoise", "verb": "cross", "object": "finish line"}
+    ]
+  },
+  {
+    "id": "fable_02",
+    "title": "The Monkey and the Crocodile",
+    "recommended_topic": "Conditionals",
+    "text": "A clever Monkey lived on a rose-apple tree beside a deep river. He shared sweet apples with a hungry Crocodile every afternoon. When the Crocodile carried the Monkey across the river, he revealed a plot to steal his heart. The Monkey lied that he left the heart on the tree, so they returned and the Monkey escaped.",
+    "gold_entities": {
+      "characters": ["Monkey", "Crocodile"],
+      "objects": ["rose-apple tree", "river", "sweet apples", "heart"]
+    },
+    "gold_triplets": [
+      {"subject": "Monkey", "verb": "share", "object": "sweet apples"},
+      {"subject": "Crocodile", "verb": "carry", "object": "Monkey"},
+      {"subject": "Crocodile", "verb": "reveal", "object": "plot"},
+      {"subject": "Monkey", "verb": "leave", "object": "heart"}
+    ]
+  },
+  {
+    "id": "fable_03",
+    "title": "The Golden Goose",
+    "recommended_topic": "Functions",
+    "text": "A poor Farmer owned a magical Goose that laid one golden egg every morning. The egg earned silver coins at the village market. Soon the Farmer grew greedy and wanted all the treasure at once. He killed the Goose with an axe, but he found no gold inside her.",
+    "gold_entities": {
+      "characters": ["Farmer", "Goose"],
+      "objects": ["golden egg", "silver coins", "market", "axe", "gold"]
+    },
+    "gold_triplets": [
+      {"subject": "Farmer", "verb": "own", "object": "Goose"},
+      {"subject": "Goose", "verb": "lay", "object": "golden egg"},
+      {"subject": "egg", "verb": "earn", "object": "silver coins"},
+      {"subject": "Farmer", "verb": "kill", "object": "Goose"},
+      {"subject": "Farmer", "verb": "find", "object": "gold"}
+    ]
+  },
+  {
+    "id": "fable_04",
+    "title": "The Crow and the Pitcher",
+    "recommended_topic": "Lists/Dicts",
+    "text": "A thirsty Crow discovered a tall pitcher holding shallow water at the bottom. He tried to tip the heavy jar, but it would not budge. Then he collected small pebbles from the ground and dropped them into the pitcher. Each pebble raised the water until the Crow drank safely.",
+    "gold_entities": {
+      "characters": ["Crow"],
+      "objects": ["pitcher", "water", "jar", "pebbles", "ground"]
+    },
+    "gold_triplets": [
+      {"subject": "Crow", "verb": "discover", "object": "pitcher"},
+      {"subject": "Crow", "verb": "tip", "object": "jar"},
+      {"subject": "Crow", "verb": "collect", "object": "pebbles"},
+      {"subject": "Crow", "verb": "drop", "object": "pebbles"},
+      {"subject": "pebble", "verb": "raise", "object": "water"}
+    ]
+  },
+  {
+    "id": "fable_05",
+    "title": "The Fox and the Crow",
+    "recommended_topic": "Conditionals",
+    "text": "A black Crow perched on a high branch holding a piece of cheese in her beak. A sly Fox spotted the cheese and praised her glossy feathers. When he asked the Crow to sing a song, she opened her beak proudly. The cheese fell onto the grass, and the Fox snatched the prize.",
+    "gold_entities": {
+      "characters": ["Crow", "Fox"],
+      "objects": ["branch", "cheese", "beak", "feathers", "song", "grass", "prize"]
+    },
+    "gold_triplets": [
+      {"subject": "Crow", "verb": "hold", "object": "cheese"},
+      {"subject": "Fox", "verb": "spot", "object": "cheese"},
+      {"subject": "Fox", "verb": "praise", "object": "feathers"},
+      {"subject": "Crow", "verb": "open", "object": "beak"},
+      {"subject": "Fox", "verb": "snatch", "object": "prize"}
+    ]
+  },
+  {
+    "id": "fable_06",
+    "title": "The Ant and the Grasshopper",
+    "recommended_topic": "Loops",
+    "text": "All summer, a diligent Ant gathered wheat grains and carried them into a warm nest. Nearby, a carefree Grasshopper played his violin and sang cheerful songs. Whenever the Ant warned him about winter, he laughed at the warning. When snow covered the meadow, the Ant shared spare corn with the shivering Grasshopper.",
+    "gold_entities": {
+      "characters": ["Ant", "Grasshopper"],
+      "objects": ["wheat grains", "nest", "violin", "songs", "snow", "meadow", "corn"]
+    },
+    "gold_triplets": [
+      {"subject": "Ant", "verb": "gather", "object": "wheat grains"},
+      {"subject": "Ant", "verb": "carry", "object": "wheat grains"},
+      {"subject": "Grasshopper", "verb": "play", "object": "violin"},
+      {"subject": "Grasshopper", "verb": "sing", "object": "songs"},
+      {"subject": "Ant", "verb": "share", "object": "corn"}
+    ]
+  },
+  {
+    "id": "fable_07",
+    "title": "The Lion and the Mouse",
+    "recommended_topic": "Functions",
+    "text": "A sleeping Lion caught a tiny Mouse under his heavy paw. The Mouse begged for mercy and promised to repay the kindness later. Days later, hunters trapped the Lion inside a strong rope net. Hearing his roar, the Mouse gnawed the ropes and freed the Lion.",
+    "gold_entities": {
+      "characters": ["Lion", "Mouse", "hunters"],
+      "objects": ["paw", "rope net", "ropes"]
+    },
+    "gold_triplets": [
+      {"subject": "Lion", "verb": "catch", "object": "Mouse"},
+      {"subject": "Mouse", "verb": "repay", "object": "kindness"},
+      {"subject": "hunters", "verb": "trap", "object": "Lion"},
+      {"subject": "Mouse", "verb": "gnaw", "object": "ropes"},
+      {"subject": "Mouse", "verb": "free", "object": "Lion"}
+    ]
+  },
+  {
+    "id": "fable_08",
+    "title": "The Boy Who Cried Wolf",
+    "recommended_topic": "Variables",
+    "text": "A bored Shepherd guarded his sheep on a quiet hillside above the village. Twice he shouted false alarms so the villagers ran up the hill with wooden sticks. They scolded him when they saw no Wolf in the pasture. When a real Wolf attacked the flock, nobody trusted his warning.",
+    "gold_entities": {
+      "characters": ["Shepherd", "villagers", "Wolf"],
+      "objects": ["sheep", "hillside", "village", "alarms", "wooden sticks", "flock"]
+    },
+    "gold_triplets": [
+      {"subject": "Shepherd", "verb": "guard", "object": "sheep"},
+      {"subject": "Shepherd", "verb": "shout", "object": "alarms"},
+      {"subject": "villagers", "verb": "scold", "object": "Shepherd"},
+      {"subject": "Wolf", "verb": "attack", "object": "flock"}
+    ]
+  },
+  {
+    "id": "fable_09",
+    "title": "The Fox and the Grapes",
+    "recommended_topic": "Variables",
+    "text": "A hungry Fox noticed ripe purple grapes hanging from a tall wooden trellis. He leaped high into the air to grab a juicy bunch. After several failed jumps, his legs grew tired and sore. Finally, he walked away and claimed the grapes tasted sour.",
+    "gold_entities": {
+      "characters": ["Fox"],
+      "objects": ["purple grapes", "trellis", "bunch", "legs"]
+    },
+    "gold_triplets": [
+      {"subject": "Fox", "verb": "notice", "object": "purple grapes"},
+      {"subject": "Fox", "verb": "grab", "object": "bunch"},
+      {"subject": "Fox", "verb": "claim", "object": "grapes"}
+    ]
+  },
+  {
+    "id": "fable_10",
+    "title": "The Milkmaid and Her Pail",
+    "recommended_topic": "Lists/Dicts",
+    "text": "A cheerful Milkmaid balanced a full pail of fresh milk on her head. While walking to the market, she listed plans to buy eggs, chickens, and a silk dress. If she sold the eggs, she would earn extra gold coins. Suddenly she tossed her head, spilled the milk, and lost every dream.",
+    "gold_entities": {
+      "characters": ["Milkmaid"],
+      "objects": ["pail", "milk", "market", "eggs", "chickens", "silk dress", "gold coins"]
+    },
+    "gold_triplets": [
+      {"subject": "Milkmaid", "verb": "balance", "object": "pail"},
+      {"subject": "Milkmaid", "verb": "buy", "object": "eggs"},
+      {"subject": "Milkmaid", "verb": "earn", "object": "gold coins"},
+      {"subject": "Milkmaid", "verb": "spill", "object": "milk"},
+      {"subject": "Milkmaid", "verb": "lose", "object": "dream"}
+    ]
+  },
+  {
+    "id": "fable_11",
+    "title": "The Clever Rabbit and the Lion",
+    "recommended_topic": "Functions",
+    "text": "A fierce Lion demanded one forest animal every day for dinner. When a clever Rabbit arrived late, he told the Lion about a rival king inside a deep well. The Lion peered into the water and saw his own reflection. Thinking he saw an enemy, he leaped into the well and vanished.",
+    "gold_entities": {
+      "characters": ["Lion", "Rabbit"],
+      "objects": ["dinner", "well", "water", "reflection"]
+    },
+    "gold_triplets": [
+      {"subject": "Lion", "verb": "demand", "object": "animal"},
+      {"subject": "Rabbit", "verb": "tell", "object": "Lion"},
+      {"subject": "Lion", "verb": "see", "object": "reflection"},
+      {"subject": "Lion", "verb": "see", "object": "enemy"}
+    ]
+  },
+  {
+    "id": "fable_12",
+    "title": "The Thirsty Pigeon and the Ant",
+    "recommended_topic": "Conditionals",
+    "text": "A tiny Ant slipped into a fast stream while drinking clear water. Seeing the danger, a kind Pigeon plucked a green leaf and dropped it near the Ant. The Ant climbed onto the floating leaf and drifted safely to the bank. Later, when a hunter aimed an arrow at the Pigeon, the Ant bit his heel.",
+    "gold_entities": {
+      "characters": ["Ant", "Pigeon", "hunter"],
+      "objects": ["stream", "water", "green leaf", "bank", "arrow", "heel"]
+    },
+    "gold_triplets": [
+      {"subject": "Pigeon", "verb": "pluck", "object": "green leaf"},
+      {"subject": "Pigeon", "verb": "drop", "object": "green leaf"},
+      {"subject": "hunter", "verb": "aim", "object": "arrow"},
+      {"subject": "Ant", "verb": "bite", "object": "heel"}
+    ]
+  },
+  {
+    "id": "fable_13",
+    "title": "The Bundle of Sticks",
+    "recommended_topic": "Lists/Dicts",
+    "text": "An old Father gathered his quarreling sons and handed them a tight bundle of wooden sticks. Each son tried hard to snap the bundle, yet nobody broke it. Then the Father untied the string and gave one single stick to each boy. Every son snapped his single stick easily.",
+    "gold_entities": {
+      "characters": ["Father", "sons"],
+      "objects": ["bundle", "wooden sticks", "string", "stick"]
+    },
+    "gold_triplets": [
+      {"subject": "Father", "verb": "gather", "object": "sons"},
+      {"subject": "Father", "verb": "hand", "object": "bundle"},
+      {"subject": "son", "verb": "snap", "object": "bundle"},
+      {"subject": "Father", "verb": "untie", "object": "string"},
+      {"subject": "Father", "verb": "give", "object": "stick"},
+      {"subject": "son", "verb": "snap", "object": "stick"}
+    ]
+  },
+  {
+    "id": "fable_14",
+    "title": "The Dog and His Reflection",
+    "recommended_topic": "Variables",
+    "text": "A greedy Dog carried a juicy bone across a narrow wooden bridge. Looking down into the calm river, he saw another dog holding a bigger bone. He barked loudly to snatch that second bone from the water. As he opened his mouth, his own bone sank to the bottom.",
+    "gold_entities": {
+      "characters": ["Dog"],
+      "objects": ["bone", "wooden bridge", "river", "water", "mouth"]
+    },
+    "gold_triplets": [
+      {"subject": "Dog", "verb": "carry", "object": "bone"},
+      {"subject": "Dog", "verb": "see", "object": "dog"},
+      {"subject": "Dog", "verb": "snatch", "object": "bone"},
+      {"subject": "Dog", "verb": "open", "object": "mouth"}
+    ]
+  },
+  {
+    "id": "fable_15",
+    "title": "The Town Mouse and the Country Mouse",
+    "recommended_topic": "Loops",
+    "text": "A Country Mouse invited his cousin, the Town Mouse, to share simple barley grains in a quiet barn. Unimpressed, the Town Mouse took him to a grand dining hall filled with sweet cakes and cheese. Every time they tasted a treat, fierce cats chased them back into a narrow hole. Exhausted, the Country Mouse packed his bag and returned home.",
+    "gold_entities": {
+      "characters": ["Country Mouse", "Town Mouse", "cats"],
+      "objects": ["barley grains", "barn", "dining hall", "cakes", "cheese", "hole", "bag"]
+    },
+    "gold_triplets": [
+      {"subject": "Country Mouse", "verb": "invite", "object": "Town Mouse"},
+      {"subject": "Country Mouse", "verb": "share", "object": "barley grains"},
+      {"subject": "Town Mouse", "verb": "take", "object": "Country Mouse"},
+      {"subject": "cats", "verb": "chase", "object": "Country Mouse"},
+      {"subject": "Country Mouse", "verb": "pack", "object": "bag"}
+    ]
+  }
+]

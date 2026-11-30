@@ -1,0 +1,218 @@
+{
+  "dataset": "data/sample_stories.json",
+  "num_stories": 15,
+  "baseline": {
+    "name": "Baseline (Regex + Basic POS)",
+    "entities": {
+      "precision": 0.4954,
+      "recall": 0.5,
+      "f1": 0.4977,
+      "tp": 54,
+      "fp": 55,
+      "fn": 54
+    },
+    "triplets": {
+      "precision": 0.6,
+      "recall": 0.1304,
+      "f1": 0.2143,
+      "tp": 9,
+      "fp": 6,
+      "fn": 60
+    },
+    "overall_precision": 0.5477,
+    "overall_recall": 0.3152,
+    "overall_f1": 0.356,
+    "code_syntax_pass_rate": 0.9333
+  },
+  "proposed": {
+    "name": "Proposed (Coref + spaCy NER + Dependency Parsing)",
+    "entities": {
+      "precision": 0.7941,
+      "recall": 1.0,
+      "f1": 0.8852,
+      "tp": 108,
+      "fp": 28,
+      "fn": 0
+    },
+    "triplets": {
+      "precision": 0.6163,
+      "recall": 0.7681,
+      "f1": 0.6839,
+      "tp": 53,
+      "fp": 33,
+      "fn": 16
+    },
+    "overall_precision": 0.7052,
+    "overall_recall": 0.8841,
+    "overall_f1": 0.7845,
+    "code_syntax_pass_rate": 1.0,
+    "ast_snippets_checked": 300
+  },
+  "per_story": [
+    {
+      "id": "fable_01",
+      "title": "The Tortoise and the Hare",
+      "recommended_topic": "Loops",
+      "baseline_entity_f1": 0.5333,
+      "proposed_entity_f1": 0.9231,
+      "baseline_triplet_f1": 0.0,
+      "proposed_triplet_f1": 1.0,
+      "proposed_corefs_resolved": 3,
+      "proposed_syntax_valid": true
+    },
+    {
+      "id": "fable_02",
+      "title": "The Monkey and the Crocodile",
+      "recommended_topic": "Conditionals",
+      "baseline_entity_f1": 0.6667,
+      "proposed_entity_f1": 0.8,
+      "baseline_triplet_f1": 0.4,
+      "proposed_triplet_f1": 0.8889,
+      "proposed_corefs_resolved": 5,
+      "proposed_syntax_valid": true
+    },
+    {
+      "id": "fable_03",
+      "title": "The Golden Goose",
+      "recommended_topic": "Functions",
+      "baseline_entity_f1": 0.4615,
+      "proposed_entity_f1": 0.875,
+      "baseline_triplet_f1": 0.0,
+      "proposed_triplet_f1": 0.8,
+      "proposed_corefs_resolved": 3,
+      "proposed_syntax_valid": true
+    },
+    {
+      "id": "fable_04",
+      "title": "The Crow and the Pitcher",
+      "recommended_topic": "Lists/Dicts",
+      "baseline_entity_f1": 0.6154,
+      "proposed_entity_f1": 0.8571,
+      "baseline_triplet_f1": 0.3333,
+      "proposed_triplet_f1": 0.8,
+      "proposed_corefs_resolved": 4,
+      "proposed_syntax_valid": true
+    },
+    {
+      "id": "fable_05",
+      "title": "The Fox and the Crow",
+      "recommended_topic": "Conditionals",
+      "baseline_entity_f1": 0.7059,
+      "proposed_entity_f1": 1.0,
+      "baseline_triplet_f1": 0.5,
+      "proposed_triplet_f1": 0.4615,
+      "proposed_corefs_resolved": 5,
+      "proposed_syntax_valid": true
+    },
+    {
+      "id": "fable_06",
+      "title": "The Ant and the Grasshopper",
+      "recommended_topic": "Loops",
+      "baseline_entity_f1": 0.3529,
+      "proposed_entity_f1": 0.9474,
+      "baseline_triplet_f1": 0.0,
+      "proposed_triplet_f1": 0.7692,
+      "proposed_corefs_resolved": 4,
+      "proposed_syntax_valid": true
+    },
+    {
+      "id": "fable_07",
+      "title": "The Lion and the Mouse",
+      "recommended_topic": "Functions",
+      "baseline_entity_f1": 0.5,
+      "proposed_entity_f1": 0.9231,
+      "baseline_triplet_f1": 0.5714,
+      "proposed_triplet_f1": 0.8,
+      "proposed_corefs_resolved": 2,
+      "proposed_syntax_valid": true
+    },
+    {
+      "id": "fable_08",
+      "title": "The Boy Who Cried Wolf",
+      "recommended_topic": "Variables",
+      "baseline_entity_f1": 0.5556,
+      "proposed_entity_f1": 0.9,
+      "baseline_triplet_f1": 0.4,
+      "proposed_triplet_f1": 0.5455,
+      "proposed_corefs_resolved": 6,
+      "proposed_syntax_valid": true
+    },
+    {
+      "id": "fable_09",
+      "title": "The Fox and the Grapes",
+      "recommended_topic": "Variables",
+      "baseline_entity_f1": 0.4,
+      "proposed_entity_f1": 0.9091,
+      "baseline_triplet_f1": 0.0,
+      "proposed_triplet_f1": 0.3333,
+      "proposed_corefs_resolved": 3,
+      "proposed_syntax_valid": true
+    },
+    {
+      "id": "fable_10",
+      "title": "The Milkmaid and Her Pail",
+      "recommended_topic": "Lists/Dicts",
+      "baseline_entity_f1": 0.5714,
+      "proposed_entity_f1": 0.8421,
+      "baseline_triplet_f1": 0.0,
+      "proposed_triplet_f1": 0.5455,
+      "proposed_corefs_resolved": 6,
+      "proposed_syntax_valid": true
+    },
+    {
+      "id": "fable_11",
+      "title": "The Clever Rabbit and the Lion",
+      "recommended_topic": "Functions",
+      "baseline_entity_f1": 0.5714,
+      "proposed_entity_f1": 0.8,
+      "baseline_triplet_f1": 0.0,
+      "proposed_triplet_f1": 0.6667,
+      "proposed_corefs_resolved": 4,
+      "proposed_syntax_valid": true
+    },
+    {
+      "id": "fable_12",
+      "title": "The Thirsty Pigeon and the Ant",
+      "recommended_topic": "Conditionals",
+      "baseline_entity_f1": 0.5263,
+      "proposed_entity_f1": 0.9474,
+      "baseline_triplet_f1": 0.3333,
+      "proposed_triplet_f1": 0.6,
+      "proposed_corefs_resolved": 2,
+      "proposed_syntax_valid": true
+    },
+    {
+      "id": "fable_13",
+      "title": "The Bundle of Sticks",
+      "recommended_topic": "Lists/Dicts",
+      "baseline_entity_f1": 0.6,
+      "proposed_entity_f1": 0.8,
+      "baseline_triplet_f1": 0.2857,
+      "proposed_triplet_f1": 0.9231,
+      "proposed_corefs_resolved": 4,
+      "proposed_syntax_valid": true
+    },
+    {
+      "id": "fable_14",
+      "title": "The Dog and His Reflection",
+      "recommended_topic": "Variables",
+      "baseline_entity_f1": 0.3077,
+      "proposed_entity_f1": 0.8,
+      "baseline_triplet_f1": 0.0,
+      "proposed_triplet_f1": 0.6667,
+      "proposed_corefs_resolved": 5,
+      "proposed_syntax_valid": true
+    },
+    {
+      "id": "fable_15",
+      "title": "The Town Mouse and the Country Mouse",
+      "recommended_topic": "Loops",
+      "baseline_entity_f1": 0.1176,
+      "proposed_entity_f1": 0.9091,
+      "baseline_triplet_f1": 0.0,
+      "proposed_triplet_f1": 0.3636,
+      "proposed_corefs_resolved": 5,
+      "proposed_syntax_valid": true
+    }
+  ]
+}
