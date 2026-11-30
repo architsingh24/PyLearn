@@ -1,4 +1,4 @@
-# Folklore Python Academy (PyBe) — Story-Driven NLP & Python Learning Dashboard
+# PyLearn — Story-Driven NLP & Python Learning Dashboard
 
 PyBe transforms classic fables and user-submitted short stories into interactive, animated Python learning quests. An academic **spaCy + Python AST NLP pipeline** powers dynamic story-to-Python entity mapping, syntactic triplet extraction, AST-verified quiz generation, and quantitative evaluation.
 
